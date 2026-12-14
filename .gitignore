@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Runtime state, recordings, and machine-specific caches
+mission_control/runtime/
+mission_control/archives/
+mission_control/prompt_cache/
+mission_control/trials.jsonl
+mission_control/workspace_align.json
+mission_control/camera_calib_override.json
+purewam_init_pose.json
+rollout_videos/
+demos/
+teleop_dataset/
+stage0_out/
+paper_showcase_*/
+astribot_s1_deployment/
+
+# Large media & datasets
+*.mp4
+*.avi
+*.mkv
+*.hdf5
+*.h5
+*.pt
+*.pth
+*.safetensors
+
+# OS / Editor
+.DS_Store
+*.log
+*.tmp
