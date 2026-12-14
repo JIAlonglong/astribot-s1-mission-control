@@ -167,8 +167,11 @@ STAGE_DEFS: list[dict[str, Any]] = [
 ]
 
 
-def detect_robot_ros_ip(master_ip: str = "192.168.0.10") -> str:
+def detect_robot_ros_ip(master_ip: str | None = None) -> str:
     """Detect local IP used to reach the S1 ROS master."""
+    if not master_ip:
+        master_uri = os.environ.get("ROS_MASTER_URI", "")
+        master_ip = urlparse(master_uri).hostname or "192.168.0.10"
     try:
         out = subprocess.check_output(
             ["ip", "route", "get", master_ip], text=True, timeout=2.0
