@@ -1,0 +1,2111 @@
+{
+  "audit_at": "2026-11-29T06:29:48.320506+00:00",
+  "scope": "Read-only local files and bounded NAS listings, ROS master topic metadata. No hardware SDK initialized.",
+  "checkpoints": [
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_50k/50000",
+      "weight_bytes": 7473091464,
+      "header_sha256": "d0205ce5ea14bdd5f542284c2996932f7489b66d2f3a05a79a5580694427d9e4",
+      "tensor_count": 812,
+      "dtypes": [
+        "BF16",
+        "F32"
+      ],
+      "stats": [
+        {
+          "path": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_50k/50000/assets/local_s1_joint25/norm_stats.json",
+          "sha256": "2eb4eed36ec4e9d974c888415b46e7504d92d85041804a5662578edbf085fc0d",
+          "dimensions": {
+            "state": {
+              "mean": 32,
+              "std": 32,
+              "q01": 32,
+              "q99": 32
+            },
+            "actions": {
+              "mean": 32,
+              "std": 32,
+              "q01": 32,
+              "q99": 32
+            }
+          }
+        }
+      ],
+      "weight_sha256": "1687c889d98c7318ca871c7f126011e0fbb6f55241882cc501468b9430337a6a",
+      "metadata.pt": {
+        "bytes": 3123,
+        "sha256": "f94c26175dc3894f259e9826b7461358df95c0df510775cb4c4d1454a5e10994"
+      },
+      "optimizer.pt": {
+        "bytes": 13473844442
+      },
+      "metadata_observed": {
+        "name": "pi05_s1_joint25",
+        "exp_name": "pi05_lumo_50k",
+        "batch_size": 32,
+        "num_train_steps": 50000,
+        "seed": 42,
+        "pytorch_weight_path": "/kpfs-intern/henleysu/Q4DIT/experiments/flowwam_pi05_modality/01_pi05_base/pytorch",
+        "global_step": 50000,
+        "model": {
+          "pi05": true,
+          "action_dim": 32,
+          "action_horizon": 32,
+          "dtype": "bfloat16",
+          "paligemma_variant": "gemma_2b",
+          "action_expert_variant": "gemma_300m",
+          "future_modality_enabled": false,
+          "consequence_kind": null
+        }
+      }
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088",
+      "weight_bytes": 7473091464,
+      "header_sha256": "d0205ce5ea14bdd5f542284c2996932f7489b66d2f3a05a79a5580694427d9e4",
+      "tensor_count": 812,
+      "dtypes": [
+        "BF16",
+        "F32"
+      ],
+      "stats": [
+        {
+          "path": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088/assets/local_s1_joint25/norm_stats.json",
+          "sha256": "758fe27bd46096b5478fabdc18b48451c84a556c711cafb0fe68707ce7dae7bc",
+          "dimensions": {
+            "state": {
+              "mean": 32,
+              "std": 32,
+              "q01": 32,
+              "q99": 32
+            },
+            "actions": {
+              "mean": 32,
+              "std": 32,
+              "q01": 32,
+              "q99": 32
+            }
+          }
+        }
+      ],
+      "metadata.pt": {
+        "bytes": 3123,
+        "sha256": "36fb67f2adf8bf69c2dec322efe7e197388abea4cec0daa7347a2d112c35c7cc"
+      },
+      "optimizer.pt": {
+        "bytes": 13473844442
+      },
+      "metadata_observed": {
+        "name": "pi05_flex_joint25",
+        "exp_name": "flex_1epoch_local",
+        "batch_size": 4,
+        "num_train_steps": 112088,
+        "seed": 42,
+        "pytorch_weight_path": "/kpfs-intern/henleysu/Q4DIT/experiments/flowwam_pi05_modality/01_pi05_base/pytorch",
+        "global_step": 112088,
+        "model": {
+          "pi05": true,
+          "action_dim": 32,
+          "action_horizon": 32,
+          "dtype": "bfloat16",
+          "paligemma_variant": "gemma_2b",
+          "action_expert_variant": "gemma_300m",
+          "future_modality_enabled": false,
+          "consequence_kind": null
+        }
+      }
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/openpi-astribot/checkpoints/20260319_pi05_shovel_popcorn/36000",
+      "weight_bytes": 7473091464,
+      "header_sha256": "d0205ce5ea14bdd5f542284c2996932f7489b66d2f3a05a79a5580694427d9e4",
+      "tensor_count": 812,
+      "dtypes": [
+        "BF16",
+        "F32"
+      ],
+      "stats": [
+        {
+          "path": "/home/baifuhuang/zhk_project/openpi-astribot/checkpoints/20260319_pi05_shovel_popcorn/36000/assets/shovel_popcorn/norm_stats.json",
+          "sha256": "4e6e3fd30538cd16d82fddda842a929fa1ee03811a94c5bb7b2da7ef3710be07",
+          "dimensions": {
+            "state": {
+              "mean": 32,
+              "std": 32,
+              "q01": 32,
+              "q99": 32
+            },
+            "actions": {
+              "mean": 32,
+              "std": 32,
+              "q01": 32,
+              "q99": 32
+            }
+          }
+        }
+      ],
+      "metadata.pt": {
+        "bytes": 5661555,
+        "sha256": "5b92d4b32e1fa8dd62c38e441028e7fad4a356e31176aa84cefe4af953838718"
+      },
+      "optimizer.pt": {
+        "bytes": 13473844314
+      }
+    },
+    {
+      "path": "/home/baifuhuang/workspace/waikei_ws/checkpoints/pi_05_arrange_flowers_baseline_ep600/8400",
+      "weight_bytes": 7473091464,
+      "header_sha256": "d0205ce5ea14bdd5f542284c2996932f7489b66d2f3a05a79a5580694427d9e4",
+      "tensor_count": 812,
+      "dtypes": [
+        "BF16",
+        "F32"
+      ],
+      "stats": [],
+      "metadata.pt": {
+        "bytes": 5662451,
+        "sha256": "58829f50ee40e6451aa096995291dfe6ed7c1315b0003cbf8764400f6f89948b"
+      }
+    },
+    {
+      "path": "/home/baifuhuang/workspace/waikei_ws/checkpoints/pi_05_arrange_flowers_baseline_ep600/16800",
+      "weight_bytes": 7473091464,
+      "header_sha256": "d0205ce5ea14bdd5f542284c2996932f7489b66d2f3a05a79a5580694427d9e4",
+      "tensor_count": 812,
+      "dtypes": [
+        "BF16",
+        "F32"
+      ],
+      "stats": [
+        {
+          "path": "/home/baifuhuang/workspace/waikei_ws/checkpoints/pi_05_arrange_flowers_baseline_ep600/16800/assets/local_s1_joint25/norm_stats.json",
+          "sha256": "b6edce7881e31505d6da54d9e6c011fe2757dfc74e48c31beb2b0f4a13cece84",
+          "dimensions": {
+            "state": {
+              "mean": 32,
+              "std": 32,
+              "q01": 32,
+              "q99": 32
+            },
+            "actions": {
+              "mean": 32,
+              "std": 32,
+              "q01": 32,
+              "q99": 32
+            }
+          }
+        }
+      ],
+      "metadata.pt": {
+        "bytes": 5662451,
+        "sha256": "ce421d7ca837a343ee3d5afc81b985196b6f9c168b22bf520bc529d318617a3f"
+      }
+    },
+    {
+      "path": "/home/baifuhuang/workspace/waikei_ws/checkpoints/pi_05_arrange_flowers_baseline_ep600/25200",
+      "weight_bytes": 7473091464,
+      "header_sha256": "d0205ce5ea14bdd5f542284c2996932f7489b66d2f3a05a79a5580694427d9e4",
+      "tensor_count": 812,
+      "dtypes": [
+        "BF16",
+        "F32"
+      ],
+      "stats": [],
+      "metadata.pt": {
+        "bytes": 5662451,
+        "sha256": "e1b1deb4a2e9a3ff1def01743b78cc01eb613b782337443f99485ed5034ab8d9"
+      }
+    }
+  ],
+  "source_files": [
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/README.md",
+      "bytes": 7903,
+      "sha256": "29fe0382a35ded25375aa281fbf269a9466638b02de717f922a5ac97e2ccb3a1"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/SDK_REAL_ROBOT_GUIDE.md",
+      "bytes": 20850,
+      "sha256": "3cc378e269ecd62166c516df4992bb7d205d8e67a5327787eaa20ed45cd6b5de"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/s1_pi05.py",
+      "bytes": 17333,
+      "sha256": "1d2cec24c4fa86096dc1e8c9b8f65974be6eb0bd2e7c774aeff4d86636aa1840"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/s1_action.py",
+      "bytes": 1213,
+      "sha256": "f03a9f537ebbe77b4e3a3b9c57204299c6e9eac71abd7813d25f276f19041241"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/checkpoint_profile.py",
+      "bytes": 3863,
+      "sha256": "a694ac015a0763424c5661faa0439d469e2e03eef19d1ca97fac612254fa6a6a"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/robot_rollout.py",
+      "bytes": 33100,
+      "sha256": "bcc5d7d25c4df4d99beb79ac62d2a12d2d9e37ee70e5b45f34ae803ffd2d0617"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/robot_observation.py",
+      "bytes": 8424,
+      "sha256": "dc045a04d4bc4e769e4ef3206b8282b87d89d02f8dc419cd4308fd8f906fdd7d"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/serve_pi05_s1.py",
+      "bytes": 12265,
+      "sha256": "bb39e794574792930c64e43732a06d476b18a2277957b6203f95dc7bb29839d8"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/run_robot_inference.sh",
+      "bytes": 7350,
+      "sha256": "89d27d4f442352ff555b06ce7b99f4452c5bc2174de1d69bde987a7147abe47d"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/run_robot_sdk.sh",
+      "bytes": 485,
+      "sha256": "8ba35f1dc5265372a43dc2529c83dbb6b1241459f12a85f99d479779d66eb8f9"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/s1_manifest.json",
+      "bytes": 76,
+      "sha256": "ce575a6b830049a9928744b91bde198ab8dbc5ebd89b2d6d4fe98fb2e1f8453f"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/openpi/src/openpi/models_pytorch/pi0_pytorch.py",
+      "bytes": 24539,
+      "sha256": "61c9b25702932ed4235bcb46a613bad684a0c1c37c400377e692e23cc32088c3"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/openpi/src/openpi/training/optimizer.py",
+      "bytes": 3202,
+      "sha256": "cfb5d6f6aec61fbe961287b4015c652260628a0ed4682a0dbdc271b8e65431fa"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/openpi-fortyfive/scripts/train_pytorch.py",
+      "bytes": 30014,
+      "sha256": "1601a6fdfa7e887c4933281a0fb39afddf1fc0009a6abc5e0220fdc630fa121f"
+    },
+    {
+      "path": "/home/baifuhuang/Music/vr_save_data_server/scripts/hdf5_translator_abs.py",
+      "bytes": 65873,
+      "sha256": "b55b002c3b14514f9f06b30788c0ec9d2aab791375c2efbe8a6db6346d6b04db"
+    },
+    {
+      "path": "/home/baifuhuang/Music/vr_save_data_server/scripts/save_data_server_abs.py",
+      "bytes": 81172,
+      "sha256": "becc1a063af398c3640e91725cee0ff6f3343f232a97dec8d463d86456fe79ba"
+    },
+    {
+      "path": "/home/baifuhuang/Music/vr_save_data_server/scripts/save_data_server_base.py",
+      "bytes": 29829,
+      "sha256": "db0c5d27321552e98ad3485081ad2f9ddc9bcb6bbc67adee45318d8c315d2749"
+    },
+    {
+      "path": "/home/baifuhuang/Music/vr_save_data_server/scripts/raw_hdf5_lifecycle.py",
+      "bytes": 6569,
+      "sha256": "6d0e0163161c2ebe0ec220e0714fab6e2b9bccb8b311699275ee137eb66e5db7"
+    }
+  ],
+  "repositories": [
+    {
+      "path": "/home/baifuhuang/zhk_project/openpi-fortyfive",
+      "head": "53101a61f62566d01faecc89ae50622ba5d50603",
+      "tracked_modifications": [
+        "pyproject.toml",
+        "scripts/astribot_policy_client.py",
+        "uv.lock"
+      ]
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/openpi-astribot",
+      "head": "e885d71646cb69e2dd84e78dfe7d23fd0f26e926",
+      "tracked_modifications": []
+    },
+    {
+      "path": "/home/baifuhuang/Music/vr_save_data_server",
+      "head": "b2f50a14c4c74bf3621a34baef8f8470e7695f62",
+      "tracked_modifications": []
+    },
+    {
+      "path": "/home/baifuhuang/Music/astribot_vr_driver",
+      "head": "cac1eccdbde68306251688cba066beee9dd7c5b9",
+      "tracked_modifications": []
+    },
+    {
+      "path": "/home/baifuhuang/ref/astribot_sdk_ros1",
+      "head": "182452c661a1ec9afe7f643ef391319a5eb24444",
+      "tracked_modifications": []
+    },
+    {
+      "path": "/home/baifuhuang/vla_server",
+      "head": "c9d6f78151e31475b6f28698fb7ea1abcdac42aa",
+      "tracked_modifications": [
+        "scripts/infer/infer.sh",
+        "scripts/infer/infer_pi05_qfae_encoder.sh"
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10170647_001",
+      "info_sha256": "f3f41f480fabf9890d4837e455ee0142298463bb5210f162266b3202b031d203",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 100,
+      "total_frames": 78444,
+      "splits": {
+        "train": "0:100"
+      },
+      "parquet_files": 100,
+      "mp4_files_in_videos": 400,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10182344_002",
+      "info_sha256": "7f07ae323e3433db6710c1c51138fbd6050247d5eba960d6826cd2dce561b230",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 20,
+      "total_frames": 14435,
+      "splits": {
+        "train": "0:20"
+      },
+      "parquet_files": 20,
+      "mp4_files_in_videos": 80,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10201135_001",
+      "info_sha256": "1a84d0a43381f7b49d1a6d325e75108b35158a71366539f8728173e8bfdade64",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 29,
+      "total_frames": 24504,
+      "splits": {
+        "train": "0:29"
+      },
+      "parquet_files": 29,
+      "mp4_files_in_videos": 116,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10201135_002",
+      "info_sha256": "1a84d0a43381f7b49d1a6d325e75108b35158a71366539f8728173e8bfdade64",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 29,
+      "total_frames": 24504,
+      "splits": {
+        "train": "0:29"
+      },
+      "parquet_files": 29,
+      "mp4_files_in_videos": 116,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10201135_003",
+      "info_sha256": "1a84d0a43381f7b49d1a6d325e75108b35158a71366539f8728173e8bfdade64",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 29,
+      "total_frames": 24504,
+      "splits": {
+        "train": "0:29"
+      },
+      "parquet_files": 29,
+      "mp4_files_in_videos": 116,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10201135_004",
+      "info_sha256": "1a84d0a43381f7b49d1a6d325e75108b35158a71366539f8728173e8bfdade64",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 29,
+      "total_frames": 24504,
+      "splits": {
+        "train": "0:29"
+      },
+      "parquet_files": 29,
+      "mp4_files_in_videos": 116,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10292356_002",
+      "info_sha256": "f2852d2ac7133cd3dd1108bcb2ad895f8ad903d350dfe72394a0cdfd82d8b5e7",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 50,
+      "total_frames": 41243,
+      "splits": {
+        "train": "0:50"
+      },
+      "parquet_files": 50,
+      "mp4_files_in_videos": 200,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10302205_006",
+      "info_sha256": "c70ec19b5b32ebc5ded01be8428a14c56fedc3913c27e628268cfc88f2752100",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 30,
+      "total_frames": 31359,
+      "splits": {
+        "train": "0:30"
+      },
+      "parquet_files": 30,
+      "mp4_files_in_videos": 120,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/11021642_002",
+      "info_sha256": "7a87f1c1e5c284ca8900aac7dff4b4a52e88e002c1af7bce35d08c955fdecedd",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 30,
+      "total_frames": 26320,
+      "splits": {
+        "train": "0:30"
+      },
+      "parquet_files": 30,
+      "mp4_files_in_videos": 120,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/11021642_003",
+      "info_sha256": "04f5c40dadbfd49e5d1a2b4950b8730aaf692528511f1bba3478677eb47871a1",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 20,
+      "total_frames": 17438,
+      "splits": {
+        "train": "0:20"
+      },
+      "parquet_files": 20,
+      "mp4_files_in_videos": 80,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/openpi-fortyfive/Datasets/dreamlake_data/lerobotv2/lerobotv2",
+      "info_sha256": "c7f2948db9bc2a59ce54a05ef2ac1a8fb626b1e95daee42f6a0b5ffd93e29da2",
+      "robot_type": "astribot",
+      "fps": 30,
+      "total_episodes": 104,
+      "total_frames": 57852,
+      "splits": {
+        "train": "0:104"
+      },
+      "parquet_files": 104,
+      "mp4_files_in_videos": 312,
+      "label_coverage": "not globally established"
+    },
+    {
+      "path": "/home/baifuhuang/vla_server/examples/data/lerobot_so3_data_30hz",
+      "info_sha256": "05cb1ff447bcc572684e3831447375e4bf0afddd8de953eef698e78fa3e3af3e",
+      "robot_type": "S1-stationary",
+      "fps": 30,
+      "total_episodes": 5,
+      "total_frames": 2907,
+      "splits": {
+        "train": "0:5"
+      },
+      "parquet_files": 5,
+      "mp4_files_in_videos": 15,
+      "label_coverage": "not globally established"
+    }
+  ],
+  "rollouts": {
+    "rollouts": {
+      "directory_count": 18,
+      "nonempty_chunk_directory_count": 13,
+      "chunk_status_counts": {
+        "completed": 117,
+        "failed": 7
+      },
+      "runs": [
+        {
+          "name": "20261112_163041",
+          "chunk_status_counts": {
+            "completed": 6,
+            "failed": 1
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_163151",
+          "chunk_status_counts": {
+            "completed": 13,
+            "failed": 1
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_163458",
+          "chunk_status_counts": {},
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_163520",
+          "chunk_status_counts": {},
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_163548",
+          "chunk_status_counts": {
+            "completed": 9,
+            "failed": 1
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_163841",
+          "chunk_status_counts": {},
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_163856",
+          "chunk_status_counts": {},
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_163938",
+          "chunk_status_counts": {},
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_163955",
+          "chunk_status_counts": {
+            "completed": 7,
+            "failed": 1
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_164237",
+          "chunk_status_counts": {
+            "completed": 14,
+            "failed": 1
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_164407",
+          "chunk_status_counts": {
+            "completed": 26
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_185407",
+          "chunk_status_counts": {
+            "completed": 6
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_190803",
+          "chunk_status_counts": {
+            "completed": 12
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_191056",
+          "chunk_status_counts": {
+            "completed": 11,
+            "failed": 1
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_191453",
+          "chunk_status_counts": {
+            "completed": 2
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_193301",
+          "chunk_status_counts": {
+            "completed": 3
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "20261112_193522",
+          "chunk_status_counts": {
+            "completed": 6,
+            "failed": 1
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        },
+        {
+          "name": "zebra_joint25_verified",
+          "chunk_status_counts": {
+            "completed": 2
+          },
+          "run_json": false,
+          "sdk_commands_jsonl": false,
+          "mp4_files": 0
+        }
+      ]
+    },
+    "action_record": {
+      "directory_count": 15,
+      "nonempty_chunk_directory_count": 15,
+      "chunk_status_counts": {
+        "completed": 107,
+        "failed": 15
+      },
+      "runs": [
+        {
+          "name": "seed11_Use_the_left_arm_put_the_yellow_block_into_the_pink_plate_20261112_200605_8930e382",
+          "chunk_status_counts": {
+            "completed": 6,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 11,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "Use the left arm: put the yellow block into the pink plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed11_Use_the_left_arm_put_the_yellow_block_into_the_pink_plate_20261112_200721_fe6d0e3e",
+          "chunk_status_counts": {
+            "completed": 12,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 11,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "Use the left arm: put the yellow block into the pink plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed11_hold_the_yellow_block_on_the_gripper_and_put_it_into_the_plate_20261112_200411_2aff9c9e",
+          "chunk_status_counts": {
+            "completed": 7,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 11,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "hold the yellow block on the gripper and put it into the plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed11_put_the_yellow_block_into_the_pink_plate_20261112_200137_0458ce93",
+          "chunk_status_counts": {
+            "completed": 13,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 11,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the pink plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed11_put_the_yellow_block_into_the_plate_20261112_194235_9f349c9e",
+          "chunk_status_counts": {
+            "completed": 6,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 11,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed11_put_the_yellow_block_into_the_plate_20261112_195000_f9ee2768",
+          "chunk_status_counts": {
+            "completed": 5,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 11,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed11_put_the_yellow_block_into_the_plate_20261112_195750_b37859b8",
+          "chunk_status_counts": {
+            "completed": 14,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 11,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed11_put_the_yellow_block_into_the_white_plate_20261112_200015_2f5d0138",
+          "chunk_status_counts": {
+            "completed": 7,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 11,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the white plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed137_put_the_yellow_block_into_the_plate_20261112_195607_3f5ec3c7",
+          "chunk_status_counts": {
+            "completed": 7,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 137,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed2078_put_the_yellow_block_into_the_pink_plate_20261112_201315_ee598f45",
+          "chunk_status_counts": {
+            "completed": 6,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 2078,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the pink plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed32_put_the_yellow_block_into_the_plate_20261112_194843_3cd3307f",
+          "chunk_status_counts": {
+            "completed": 7,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 32,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed42_put_the_yellow_block_into_the_plate_20261112_195150_aff48929",
+          "chunk_status_counts": {
+            "completed": 5,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 42,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed42_put_the_yellow_block_into_the_plate_20261112_195340_5ef472d3",
+          "chunk_status_counts": {
+            "completed": 3,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 42,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed507_put_the_yellow_block_into_the_pink_plate_20261112_201442_873a222b",
+          "chunk_status_counts": {
+            "completed": 3,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 507,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the pink plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        },
+        {
+          "name": "seed77_put_the_yellow_block_into_the_plate_20261112_195450_09cfe1d5",
+          "chunk_status_counts": {
+            "completed": 6,
+            "failed": 1
+          },
+          "run_json": true,
+          "sdk_commands_jsonl": true,
+          "mp4_files": 0,
+          "inference_parameters": {
+            "seed": 77,
+            "max_chunks": 30,
+            "execute_steps": 25,
+            "fps": 30,
+            "speed": 0.5,
+            "control_hz": 250,
+            "state_type": null,
+            "rtc": true
+          },
+          "prompt": "put the yellow block into the plate.",
+          "checkpoint": "/home/baifuhuang/suheng/pi05_s1_server/ckpts/pi05_lumo_flex/112088"
+        }
+      ]
+    }
+  },
+  "resources": {
+    "gpu": {
+      "returncode": 0,
+      "stdout": "NVIDIA GeForce RTX 4070 SUPER, 12282 MiB, 836 MiB, 550.144.03"
+    },
+    "disk": {
+      "returncode": 0,
+      "stdout": "文件系统                   容量  已用  可用 已用% 挂载点\n/dev/mapper/vgubuntu-root  915G  753G  116G   87% /\n//10.11.5.12/data-set      943T  765T  178T   82% /mnt/nfs_share"
+    },
+    "ram": {
+      "returncode": 0,
+      "stdout": "总计         已用        空闲      共享    缓冲/缓存    可用\n内存：        31Gi        10Gi       529Mi       171Mi        19Gi        19Gi\n交换：       975Mi       916Mi        59Mi"
+    },
+    "cpu": {
+      "returncode": 0,
+      "stdout": "架构：                                x86_64\nCPU 运行模式：                        32-bit, 64-bit\n字节序：                              Little Endian\nAddress sizes:                        46 bits physical, 48 bits virtual\nCPU:                                  20\n在线 CPU 列表：                       0-19\n每个核的线程数：                      1\n每个座的核数：                        14\n座：                                  1\nNUMA 节点：                           1\n厂商 ID：                             GenuineIntel\nCPU 系列：                            6\n型号：                                183\n型号名称：                            Intel(R) Core(TM) i5-14600K\n步进：                                1\nCPU MHz：                             3500.000\nCPU 最大 MHz：                        5300.0000\nCPU 最小 MHz：                        800.0000\nBogoMIPS：                            6988.80\n虚拟化：                              VT-x\nL1d 缓存：                            336 KiB\nL1i 缓存：                            224 KiB\nL2 缓存：                             14 MiB\nNUMA 节点0 CPU：                      0-19\nVulnerability Gather data sampling:   Not affected\nVulnerability Itlb multihit:          Not affected\nVulnerability L1tf:                   Not affected\nVulnerability Mds:                    Not affected\nVulnerability Meltdown:               Not affected\nVulnerability Mmio stale data:        Not affected\nVulnerability Reg file data sampling: Mitigation; Clear Register File\nVulnerability Retbleed:               Not affected\nVulnerability Spec rstack overflow:   Not affected\nVulnerability Spec store bypass:      Mitigation; Speculative Store Bypass disabled via prctl and seccomp\nVulnerability Spectre v1:             Mitigation; usercopy/swapgs barriers and __user pointer sanitization\nVulnerability Spectre v2:             Mitigation; Enhanced / Automatic IBRS; IBPB conditional; RSB filling; PBRSB-eIBRS SW sequence; BHI BHI_DIS_S\nVulnerability Srbds:                  Not affected\nVulnerability Tsx async abort:        Not affected\n标记：                                fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf tsc_known_freq pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb intel_pt sha_ni xsaveopt xsavec xgetbv1 xsaves split_lock_detect avx_vnni dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp hwp_pkg_req umip pku ospke waitpkg gfni vaes vpclmulqdq tme rdpid movdiri movdir64b fsrm md_clear serialize pconfig arch_lbr flush_l1d arch_capabilities"
+    }
+  },
+  "cvap": {
+    "mp4_files": 18,
+    "attribution": "Separate CVAP service. Checkpoint and semantic no-intervention success unverified. No run.json credentials copied.",
+    "root": "/home/baifuhuang/suheng/pi05_s1_server/cvap/runs"
+  },
+  "gaps": [
+    "Robot serial and camera hardware models",
+    "Fresh message rate and clock synchronization",
+    "Task props/reset/emergency-stop operator procedure",
+    "No verified no-intervention semantic success chain for selected checkpoint",
+    "Original training manifests and source provenance missing",
+    "Trainer/version integration, masks, source-balanced sampling and split allowlists need implementation",
+    "External training GPU and human availability unconfirmed",
+    "Internet and remote compute connectivity untested"
+  ],
+  "checkpoint_metadata_read_method": "Read zip data.pkl using a restricted stdlib Unpickler. Only pathlib classes and inert flax filter markers allowed. No model code or SDK imported.",
+  "dataset_samples": [
+    {
+      "parquet": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10292356_002/data/chunk-000/episode_000002.parquet",
+      "rows": 737,
+      "columns": [
+        "command_poses_dict.astribot_arm_left",
+        "command_poses_dict.astribot_arm_right",
+        "command_poses_dict.astribot_chassis",
+        "command_poses_dict.astribot_gripper_left",
+        "command_poses_dict.astribot_gripper_right",
+        "command_poses_dict.astribot_head",
+        "command_poses_dict.astribot_torso",
+        "command_poses_dict.command",
+        "command_poses_dict.merge_pose",
+        "joints_dict.joints_position_command",
+        "joints_dict.joints_position_state",
+        "joints_dict.joints_velocity_state",
+        "poses_dict.astribot_arm_left",
+        "poses_dict.astribot_arm_right",
+        "poses_dict.astribot_chassis",
+        "poses_dict.astribot_gripper_left",
+        "poses_dict.astribot_gripper_right",
+        "poses_dict.astribot_head",
+        "poses_dict.astribot_torso",
+        "poses_dict.merge_pose",
+        "xyz_quat_state.astribot_chassis",
+        "xyz_quat_state.astribot_torso",
+        "xyz_quat_state.astribot_arm_left",
+        "xyz_quat_state.astribot_arm_right",
+        "xyz_quat_state.astribot_head",
+        "xyz_quat_cmd.astribot_chassis",
+        "xyz_quat_cmd.astribot_torso",
+        "xyz_quat_cmd.astribot_arm_left",
+        "xyz_quat_cmd.astribot_arm_right",
+        "xyz_quat_cmd.astribot_head",
+        "xyz_so3_state.astribot_chassis",
+        "xyz_so3_state.astribot_torso",
+        "xyz_so3_state.astribot_arm_left",
+        "xyz_so3_state.astribot_arm_right",
+        "xyz_so3_state.astribot_head",
+        "xyz_so3_cmd.astribot_chassis",
+        "xyz_so3_cmd.astribot_torso",
+        "xyz_so3_cmd.astribot_arm_left",
+        "xyz_so3_cmd.astribot_arm_right",
+        "xyz_so3_cmd.astribot_head",
+        "joint_pose_state.astribot_chassis",
+        "joint_pose_state.astribot_torso",
+        "joint_pose_state.astribot_arm_left",
+        "joint_pose_state.astribot_gripper_left",
+        "joint_pose_state.astribot_arm_right",
+        "joint_pose_state.astribot_gripper_right",
+        "joint_pose_state.astribot_head",
+        "joint_vel_state.astribot_chassis",
+        "joint_vel_state.astribot_torso",
+        "joint_vel_state.astribot_arm_left",
+        "joint_vel_state.astribot_gripper_left",
+        "joint_vel_state.astribot_arm_right",
+        "joint_vel_state.astribot_gripper_right",
+        "joint_vel_state.astribot_head",
+        "joint_pose_cmd.astribot_chassis",
+        "joint_pose_cmd.astribot_torso",
+        "joint_pose_cmd.astribot_arm_left",
+        "joint_pose_cmd.astribot_gripper_left",
+        "joint_pose_cmd.astribot_arm_right",
+        "joint_pose_cmd.astribot_gripper_right",
+        "joint_pose_cmd.astribot_head",
+        "cartesian_so3_dict.cartesian_pose_command",
+        "cartesian_so3_dict.cartesian_pose_state",
+        "progress_ratio",
+        "progress_valid",
+        "cartesian_so3_dict.cartesian_pose_command_progress",
+        "timestamp",
+        "frame_index",
+        "episode_index",
+        "index",
+        "task_index",
+        "advantage"
+      ],
+      "joint_dimensions": {
+        "joints_dict.joints_position_command": 25,
+        "joints_dict.joints_position_state": 25
+      },
+      "video": {
+        "path": "/home/baifuhuang/zhk_project/Datasets/shovel_popcorn/10292356_002/videos/chunk-000/images_dict.head.rgb/episode_000000.mp4",
+        "codec": "h264",
+        "rate": "30",
+        "frames": 838,
+        "first_decoded_shape": [
+          1280,
+          720
+        ]
+      },
+      "coverage": "One parquet and first video frame per selected root. No whole-dataset decoding or label adjudication."
+    },
+    {
+      "parquet": "/home/baifuhuang/zhk_project/openpi-fortyfive/Datasets/dreamlake_data/lerobotv2/lerobotv2/data/chunk-000/episode_000002.parquet",
+      "rows": 838,
+      "columns": [
+        "prompt",
+        "finegrained_prompt",
+        "cartesian_so3_dict.cartesian_pose_command",
+        "cartesian_so3_dict.cartesian_pose_state",
+        "joints_dict.joints_position_command",
+        "joints_dict.joints_position_state",
+        "eye_gaze",
+        "timestamp",
+        "frame_index",
+        "episode_index",
+        "index",
+        "task_index",
+        "sub_task_index",
+        "waypoints_state",
+        "waypoints_command"
+      ],
+      "joint_dimensions": {
+        "joints_dict.joints_position_command": 25,
+        "joints_dict.joints_position_state": 25
+      },
+      "video": {
+        "path": "/home/baifuhuang/zhk_project/openpi-fortyfive/Datasets/dreamlake_data/lerobotv2/lerobotv2/videos/chunk-000/images_dict.head.rgb/episode_000000.mp4",
+        "codec": "hevc",
+        "rate": "30",
+        "frames": 748,
+        "first_decoded_shape": [
+          1280,
+          720
+        ]
+      },
+      "coverage": "One parquet and first video frame per selected root. No whole-dataset decoding or label adjudication."
+    },
+    {
+      "parquet": "/home/baifuhuang/vla_server/examples/data/lerobot_so3_data_30hz/data/chunk-000/episode_000002.parquet",
+      "rows": 521,
+      "columns": [
+        "cartesian_so3_dict.cartesian_pose_command",
+        "joints_dict.joints_position_command",
+        "joints_dict.joints_position_state",
+        "cartesian_so3_dict.cartesian_pose_state",
+        "timestamp",
+        "frame_index",
+        "episode_index",
+        "index",
+        "task_index",
+        "sub_task_index",
+        "value",
+        "advantage",
+        "action_token",
+        "reward"
+      ],
+      "joint_dimensions": {
+        "joints_dict.joints_position_command": 25,
+        "joints_dict.joints_position_state": 25
+      },
+      "video": {
+        "path": "/home/baifuhuang/vla_server/examples/data/lerobot_so3_data_30hz/videos/chunk-000/images_dict.head.rgb/episode_000000.mp4",
+        "codec": "mpeg4",
+        "rate": "30",
+        "frames": 637,
+        "first_decoded_shape": [
+          1280,
+          720
+        ]
+      },
+      "coverage": "One parquet and first video frame per selected root. No whole-dataset decoding or label adjudication."
+    }
+  ],
+  "hdf5_samples": {
+    "audit_at": "2026-11-29T06:41:37.835823+00:00",
+    "root": "/home/baifuhuang/Music/vr_save_data_server/outputs",
+    "scope": "All .hdf5 paths under this local outputs root only. Read-only schema/attrs and standard time/mode arrays. No SDK initialized.",
+    "files": [
+      {
+        "path": "/home/baifuhuang/Music/vr_save_data_server/outputs/translated_control_mode_preview/20260519_Cognition_debug_S1_39_1_episode_1.hdf5",
+        "schema": "standard",
+        "top_keys": [
+          "control_mode_labels",
+          "images_dict",
+          "joints_dict",
+          "time"
+        ],
+        "attr_keys": [
+          "created_at",
+          "episode_success",
+          "task_name"
+        ],
+        "episode_success": 1,
+        "control_mode_labels": {
+          "0": 300,
+          "1": 93
+        },
+        "frames": 393,
+        "median_dt_s": 0.033252716064453125,
+        "dataset_count": 19,
+        "dataset_examples": [
+          {
+            "key": "control_mode_labels",
+            "shape": [
+              393
+            ],
+            "dtype": "int32"
+          },
+          {
+            "key": "images_dict/head/rgb",
+            "shape": [
+              393,
+              720,
+              1280,
+              3
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head/rgb_timestamp",
+            "shape": [
+              393
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/head_stereo/rgb",
+            "shape": [
+              393,
+              480,
+              1280,
+              3
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_stereo/rgb_timestamp",
+            "shape": [
+              393
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/left/rgb",
+            "shape": [
+              393,
+              360,
+              640,
+              3
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/left/rgb_timestamp",
+            "shape": [
+              393
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/right/rgb",
+            "shape": [
+              393,
+              360,
+              640,
+              3
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/right/rgb_timestamp",
+            "shape": [
+              393
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/stereo_left/rgb",
+            "shape": [
+              393,
+              480,
+              1280,
+              3
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/stereo_right/rgb",
+            "shape": [
+              393,
+              480,
+              0,
+              3
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/torso/rgb",
+            "shape": [
+              393,
+              720,
+              1280,
+              3
+            ],
+            "dtype": "uint8"
+          }
+        ],
+        "readable": true
+      },
+      {
+        "path": "/home/baifuhuang/Music/vr_save_data_server/outputs/translated_control_mode_preview_ep2_jpeg/20260519_Cognition_debug_S1_39_1_episode_2.hdf5",
+        "schema": "standard",
+        "top_keys": [
+          "control_mode_labels",
+          "images_dict",
+          "joints_dict",
+          "time"
+        ],
+        "attr_keys": [
+          "created_at",
+          "episode_success",
+          "task_name"
+        ],
+        "episode_success": 1,
+        "control_mode_labels": {
+          "0": 450,
+          "1": 415
+        },
+        "frames": 865,
+        "median_dt_s": 0.03318357467651367,
+        "dataset_count": 22,
+        "dataset_examples": [
+          {
+            "key": "control_mode_labels",
+            "shape": [
+              865
+            ],
+            "dtype": "int32"
+          },
+          {
+            "key": "images_dict/head/rgb",
+            "shape": [
+              68180276
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head/rgb_size",
+            "shape": [
+              865
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/head/rgb_timestamp",
+            "shape": [
+              865
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/head_stereo/rgb",
+            "shape": [
+              134481968
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_stereo/rgb_size",
+            "shape": [
+              865
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/head_stereo/rgb_timestamp",
+            "shape": [
+              865
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/left/rgb",
+            "shape": [
+              31643533
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/left/rgb_size",
+            "shape": [
+              865
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/left/rgb_timestamp",
+            "shape": [
+              865
+            ],
+            "dtype": "float64"
+          },
+          {
+            "key": "images_dict/right/rgb",
+            "shape": [
+              36624493
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/right/rgb_size",
+            "shape": [
+              865
+            ],
+            "dtype": "float64"
+          }
+        ],
+        "readable": true
+      },
+      {
+        "path": "/home/baifuhuang/Music/vr_save_data_server/outputs/translator_input_control_mode_preview/20260519_Cognition_debug_S1_39_1_episode_abs_1.hdf5",
+        "schema": "raw_or_other",
+        "top_keys": [
+          "images_dict",
+          "joints_dict",
+          "poses_dict"
+        ],
+        "attr_keys": [
+          "control_mode",
+          "created_at",
+          "debug_control_mode_attr_write_attempted",
+          "debug_control_mode_attr_write_succeeded",
+          "debug_control_mode_attr_write_succeeded_at",
+          "debug_control_mode_cache_present_at_finalize",
+          "debug_control_mode_entries_at_finalize",
+          "debug_control_mode_finalize_called_at",
+          "debug_control_mode_last_clear_reason",
+          "debug_control_mode_last_command",
+          "debug_control_mode_last_entry_count",
+          "debug_control_mode_raw_created_at",
+          "debug_control_mode_receive_count",
+          "debug_control_mode_state_json",
+          "episode_success",
+          "next_ds_index",
+          "task_name"
+        ],
+        "episode_success": 1,
+        "raw_control_mode": [
+          [
+            1779160577.0972166,
+            1
+          ],
+          [
+            1779160580.1871948,
+            0
+          ]
+        ],
+        "dataset_count": 255,
+        "dataset_examples": [
+          {
+            "key": "images_dict/head_rgbd/color/count_0",
+            "shape": [
+              1
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/count_1",
+            "shape": [
+              1
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/count_2",
+            "shape": [
+              1
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_0",
+            "shape": [
+              12236914
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_1",
+            "shape": [
+              12580220
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_2",
+            "shape": [
+              7630134
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_size_0",
+            "shape": [
+              150
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_size_1",
+            "shape": [
+              151
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_size_2",
+            "shape": [
+              94
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/height_0",
+            "shape": [
+              150
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/height_1",
+            "shape": [
+              151
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/height_2",
+            "shape": [
+              94
+            ],
+            "dtype": "uint64"
+          }
+        ],
+        "readable": true
+      },
+      {
+        "path": "/home/baifuhuang/Music/vr_save_data_server/outputs/translator_input_control_mode_preview_ep2/20260519_Cognition_debug_S1_39_1_episode_abs_2.hdf5",
+        "schema": "raw_or_other",
+        "top_keys": [
+          "images_dict",
+          "joints_dict",
+          "poses_dict"
+        ],
+        "attr_keys": [
+          "control_mode",
+          "created_at",
+          "debug_control_mode_attr_write_attempted",
+          "debug_control_mode_attr_write_succeeded",
+          "debug_control_mode_attr_write_succeeded_at",
+          "debug_control_mode_cache_present_at_finalize",
+          "debug_control_mode_entries_at_finalize",
+          "debug_control_mode_finalize_called_at",
+          "debug_control_mode_last_clear_reason",
+          "debug_control_mode_last_command",
+          "debug_control_mode_last_entry_count",
+          "debug_control_mode_raw_created_at",
+          "debug_control_mode_receive_count",
+          "debug_control_mode_state_json",
+          "episode_success",
+          "next_ds_index",
+          "task_name"
+        ],
+        "episode_success": 1,
+        "raw_control_mode": [
+          [
+            1779161471.8800023,
+            1
+          ],
+          [
+            1779161480.0272543,
+            0
+          ],
+          [
+            1779161492.4562423,
+            1
+          ],
+          [
+            1779161498.0702102,
+            0
+          ]
+        ],
+        "dataset_count": 510,
+        "dataset_examples": [
+          {
+            "key": "images_dict/head_rgbd/color/count_0",
+            "shape": [
+              1
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/count_1",
+            "shape": [
+              1
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/count_2",
+            "shape": [
+              1
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/count_3",
+            "shape": [
+              1
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/count_4",
+            "shape": [
+              1
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/count_5",
+            "shape": [
+              1
+            ],
+            "dtype": "uint64"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_0",
+            "shape": [
+              10702919
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_1",
+            "shape": [
+              10911208
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_2",
+            "shape": [
+              11157149
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_3",
+            "shape": [
+              11754405
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_4",
+            "shape": [
+              13496681
+            ],
+            "dtype": "uint8"
+          },
+          {
+            "key": "images_dict/head_rgbd/color/data_5",
+            "shape": [
+              10496593
+            ],
+            "dtype": "uint8"
+          }
+        ],
+        "readable": true
+      }
+    ]
+  },
+  "nas_checkpoint_samples": {
+    "audit_at": "2026-11-29T06:42:43.716063+00:00",
+    "items": [
+      {
+        "path": "/mnt/nfs_share/pretrain_model/pi05/pi05_base_bfloat16",
+        "coverage": "Direct files and JSON headers only. Weight tensors not loaded or hashed.",
+        "files": [
+          {
+            "name": "config.json",
+            "bytes": 178
+          },
+          {
+            "name": "model-00001-of-00002.safetensors",
+            "bytes": 4984803128
+          },
+          {
+            "name": "model-00002-of-00002.safetensors",
+            "bytes": 2248847232
+          },
+          {
+            "name": "model.safetensors.index.json",
+            "bytes": 108984
+          }
+        ],
+        "config": {
+          "architectures": [
+            "Pi05Model"
+          ],
+          "model_type": "pi05",
+          "chunk_size": 32,
+          "max_action_dim": 32,
+          "torch_dtype": "bfloat16",
+          "transformers_version": "4.53.2"
+        },
+        "weight_index": {
+          "sha256": "477f7013a84a14d3c160c1e9a12bcd09a772679a13493b5fc9904ab805df78c4",
+          "metadata": {
+            "total_parameters": 3616757520,
+            "total_size": 7233515040
+          },
+          "shards": [
+            "model-00001-of-00002.safetensors",
+            "model-00002-of-00002.safetensors"
+          ]
+        },
+        "readable": true
+      },
+      {
+        "path": "/mnt/nfs_share/lerobot_datasets/ckpts/pi05_base_bfloat16",
+        "coverage": "Direct files and JSON headers only. Weight tensors not loaded or hashed.",
+        "files": [
+          {
+            "name": "config.json",
+            "bytes": 178
+          },
+          {
+            "name": "model-00001-of-00002.safetensors",
+            "bytes": 4984803128
+          },
+          {
+            "name": "model-00002-of-00002.safetensors",
+            "bytes": 2248847232
+          },
+          {
+            "name": "model.safetensors.index.json",
+            "bytes": 108984
+          }
+        ],
+        "config": {
+          "architectures": [
+            "Pi05Model"
+          ],
+          "model_type": "pi05",
+          "chunk_size": 32,
+          "max_action_dim": 32,
+          "torch_dtype": "bfloat16",
+          "transformers_version": "4.53.2"
+        },
+        "weight_index": {
+          "sha256": "477f7013a84a14d3c160c1e9a12bcd09a772679a13493b5fc9904ab805df78c4",
+          "metadata": {
+            "total_parameters": 3616757520,
+            "total_size": 7233515040
+          },
+          "shards": [
+            "model-00001-of-00002.safetensors",
+            "model-00002-of-00002.safetensors"
+          ]
+        },
+        "readable": true
+      },
+      {
+        "path": "/mnt/nfs_share/checkpoints/pi05_pnp/checkpoint-100000",
+        "coverage": "Direct files and JSON headers only. Weight tensors not loaded or hashed.",
+        "files": [
+          {
+            "name": "config.json",
+            "bytes": 5962
+          },
+          {
+            "name": "latest",
+            "bytes": 17
+          },
+          {
+            "name": "model-00001-of-00002.safetensors",
+            "bytes": 4984803128
+          },
+          {
+            "name": "model-00002-of-00002.safetensors",
+            "bytes": 3302141952
+          },
+          {
+            "name": "model.safetensors.index.json",
+            "bytes": 109074
+          },
+          {
+            "name": "trainer_state.json",
+            "bytes": 471928
+          }
+        ],
+        "config": {
+          "GPU_memory_opt_level": 0,
+          "action_expert_config": {
+            "adarms_cond_dim": 1024,
+            "attention_bias": false,
+            "attention_dropout": 0.0,
+            "head_dim": 256,
+            "hidden_act": "gelu_pytorch_tanh",
+            "hidden_activation": "gelu_pytorch_tanh",
+            "hidden_size": 1024,
+            "initializer_range": 0.02,
+            "intermediate_size": 4096,
+            "max_position_embeddings": 8192,
+            "model_type": "gemma",
+            "num_attention_heads": 8,
+            "num_hidden_layers": 18,
+            "num_key_value_heads": 1,
+            "rms_norm_eps": 1e-06,
+            "rope_theta": 10000.0,
+            "torch_dtype": "bfloat16",
+            "use_adarms": true,
+            "use_cache": true,
+            "vocab_size": 257152
+          },
+          "ar_loss_weight": 1.0,
+          "architectures": [
+            "Pi05Model"
+          ],
+          "chunk_size": 32,
+          "fm_loss_weight": 1.0,
+          "freeze_vision_encoder": false,
+          "knowledge_insulating": false,
+          "max_action_dim": 32,
+          "model_type": "pi05",
+          "paligemma_config": {
+            "_vocab_size": 257152,
+            "hidden_size": 2048,
+            "image_token_index": 257152,
+            "model_type": "paligemma",
+            "projection_dim": 2048,
+            "text_config": {
+              "_name_or_path": "",
+              "adarms_cond_dim": null,
+              "add_cross_attention": false,
+              "architectures": null,
+              "attention_bias": false,
+              "attention_dropout": 0.0,
+              "bad_words_ids": null,
+              "begin_suppress_tokens": null,
+              "bos_token_id": 2,
+              "chunk_size_feed_forward": 0,
+              "cross_attention_hidden_size": null,
+              "decoder_start_token_id": null,
+              "diversity_penalty": 0.0,
+              "do_sample": false,
+              "early_stopping": false,
+              "encoder_no_repeat_ngram_size": 0,
+              "eos_token_id": 1,
+              "exponential_decay_length_penalty": null,
+              "finetuning_task": null,
+              "forced_bos_token_id": null,
+              "forced_eos_token_id": null,
+              "head_dim": 256,
+              "hidden_act": "gelu_pytorch_tanh",
+              "hidden_activation": "gelu_pytorch_tanh",
+              "hidden_size": 2048,
+              "id2label": {
+                "0": "LABEL_0",
+                "1": "LABEL_1"
+              },
+              "initializer_range": 0.02,
+              "intermediate_size": 16384,
+              "is_decoder": false,
+              "is_encoder_decoder": false,
+              "label2id": {
+                "LABEL_0": 0,
+                "LABEL_1": 1
+              },
+              "length_penalty": 1.0,
+              "max_length": 20,
+              "max_position_embeddings": 8192,
+              "min_length": 0,
+              "model_type": "gemma",
+              "no_repeat_ngram_size": 0,
+              "num_attention_heads": 8,
+              "num_beam_groups": 1,
+              "num_beams": 1,
+              "num_hidden_layers": 18,
+              "num_image_tokens": 256,
+              "num_key_value_heads": 1,
+              "num_return_sequences": 1,
+              "output_attentions": false,
+              "output_hidden_states": false,
+              "output_scores": false,
+              "pad_token_id": 0,
+              "prefix": null,
+              "problem_type": null,
+              "pruned_heads": {},
+              "remove_invalid_values": false,
+              "repetition_penalty": 1.0,
+              "return_dict": true,
+              "return_dict_in_generate": false,
+              "rms_norm_eps": 1e-06,
+              "rope_theta": 10000.0,
+              "sep_token_id": null,
+              "suppress_tokens": null,
+              "task_specific_params": null,
+              "temperature": 1.0,
+              "tf_legacy_loss": false,
+              "tie_encoder_decoder": false,
+              "tie_word_embeddings": true,
+              "tokenizer_class": null,
+              "top_k": 50,
+              "top_p": 1.0,
+              "torch_dtype": "bfloat16",
+              "torchscript": false,
+              "typical_p": 1.0,
+              "use_adarms": false,
+              "use_bfloat16": false,
+              "use_cache": true,
+              "vocab_size": 257152
+            },
+            "torch_dtype": "bfloat16",
+            "vision_config": {
+              "_name_or_path": "",
+              "add_cross_attention": false,
+              "architectures": null,
+              "attention_dropout": 0.0,
+              "bad_words_ids": null,
+              "begin_suppress_tokens": null,
+              "bos_token_id": null,
+              "chunk_size_feed_forward": 0,
+              "cross_attention_hidden_size": null,
+              "decoder_start_token_id": null,
+              "diversity_penalty": 0.0,
+              "do_sample": false,
+              "early_stopping": false,
+              "encoder_no_repeat_ngram_size": 0,
+              "eos_token_id": null,
+              "exponential_decay_length_penalty": null,
+              "finetuning_task": null,
+              "forced_bos_token_id": null,
+              "forced_eos_token_id": null,
+              "hidden_act": "gelu_pytorch_tanh",
+              "hidden_size": 1152,
+              "id2label": {
+                "0": "LABEL_0",
+                "1": "LABEL_1"
+              },
+              "image_size": 224,
+              "intermediate_size": 4304,
+              "is_decoder": false,
+              "is_encoder_decoder": false,
+              "label2id": {
+                "LABEL_0": 0,
+                "LABEL_1": 1
+              },
+              "layer_norm_eps": 1e-06,
+              "length_penalty": 1.0,
+              "max_length": 20,
+              "min_length": 0,
+              "model_type": "siglip_vision_model",
+              "no_repeat_ngram_size": 0,
+              "num_attention_heads": 16,
+              "num_beam_groups": 1,
+              "num_beams": 1,
+              "num_channels": 3,
+              "num_hidden_layers": 27,
+              "num_return_sequences": 1,
+              "output_attentions": false,
+              "output_hidden_states": false,
+              "output_scores": false,
+              "pad_token_id": null,
+              "patch_size": 14,
+              "prefix": null,
+              "problem_type": null,
+              "projection_dim": 2048,
+              "projector_hidden_act": "gelu_fast",
+              "pruned_heads": {},
+              "remove_invalid_values": false,
+              "repetition_penalty": 1.0,
+              "return_dict": true,
+              "return_dict_in_generate": false,
+              "sep_token_id": null,
+              "suppress_tokens": null,
+              "task_specific_params": null,
+              "temperature": 1.0,
+              "tf_legacy_loss": false,
+              "tie_encoder_decoder": false,
+              "tie_word_embeddings": true,
+              "tokenizer_class": null,
+              "top_k": 50,
+              "top_p": 1.0,
+              "torch_dtype": "bfloat16",
+              "torchscript": false,
+              "typical_p": 1.0,
+              "use_bfloat16": false,
+              "vision_use_head": false,
+              "vocab_size": 257152
+            }
+          },
+          "remove_image_padding": [
+            48,
+            208
+          ],
+          "rtc_max_delay": 6,
+          "torch_dtype": "bfloat16",
+          "train_expert_only": false,
+          "training_time_rtc": true,
+          "transformers_version": "4.53.2"
+        },
+        "weight_index": {
+          "sha256": "580c0addf56fffc41101811841600ffbd477ae94541b5612c64804337261823a",
+          "metadata": {
+            "total_parameters": 4143404816,
+            "total_size": 8286809632
+          },
+          "shards": [
+            "model-00001-of-00002.safetensors",
+            "model-00002-of-00002.safetensors"
+          ]
+        },
+        "readable": true
+      }
+    ]
+  },
+  "local_dependencies": [
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/.cache/big_vision/paligemma_tokenizer.model",
+      "bytes": 4264023,
+      "sha256": "8986bb4f423f07f8c7f70d0dbe3526fb2316056c17bae71b1ea975e77a168fc6"
+    },
+    {
+      "path": "/home/baifuhuang/suheng/pi05_s1_server/assets/pi05_s1_joint25/local_s1_joint25/norm_stats.json",
+      "bytes": 6754,
+      "sha256": "2eb4eed36ec4e9d974c888415b46e7504d92d85041804a5662578edbf085fc0d"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/openpi-fortyfive/pyproject.toml",
+      "bytes": 3016,
+      "sha256": "04ed6a2a10576ea802042c15f91decbeba87f376edbb0a702d9e8342d2d11f75"
+    },
+    {
+      "path": "/home/baifuhuang/zhk_project/openpi-fortyfive/uv.lock",
+      "bytes": 804402,
+      "sha256": "a6c4e228c368df0dfb5e6600e0688bbfab913d8e223b5ec53b8513df2e9c00ec"
+    }
+  ],
+  "repository_status_scope": "tracked_modifications records git diff --name-only only, which covers unstaged tracked modifications. Staged and untracked status was not established by that field."
+}

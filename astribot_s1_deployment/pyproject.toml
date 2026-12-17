@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jialong-pi05"
+version = "0.1.0"
+description = "Offline-first PI0.5 experiment contracts and simulator"
+requires-python = ">=3.8"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+jialong = "jialong_pi05.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["jialong_pi05*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

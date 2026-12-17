@@ -25,6 +25,10 @@ astribot-s1-mission-control/
 ├── auto_align_hud.py                         # CLI for read-only HUD auto-align preview & bounded apply
 ├── stage0_offline_eval.py                    # Offline single-shot dry-run & safety-lock verifier
 ├── build_paper_showcase.py                   # Paper qualitative showcase & keyframe strip packager
+├── astribot_s1_deployment/                   # Bundled S1 rollout runtime, TCP/URDF utils & deployment helpers
+│   ├── scripts/{s1_rollout_runtime.py,s1_tcp.py,rollout_dataset.py,...}
+│   ├── envs/                                 # Reference Python 3.8 ROS / Python 3.11 inference specs
+│   └── vendor/pi05_s1_server/                # Upstream S1 geometry & client utilities
 └── mission_control/
     ├── app.py                                # Flask REST & MJPEG streaming endpoints
     ├── robot_bridge.py                       # Thread-safe state machine, ROS streams & recording muxer
@@ -52,10 +56,15 @@ astribot-s1-mission-control/
 
 ## Prerequisites & Portable Quick Start
 
-- **Dependencies**:
-  - S1 runtime Python venv (e.g. `core-wam`, Python `3.8.10` with `core.astribot_api`, `rospy`, `cv2` FFmpeg codecs, `numpy`, `scipy`, `flask`).
-  - Helper runtime scripts from `astribot_s1_deployment` (`s1_rollout_runtime.py`, `s1_tcp.py`) alongside the workspace (`<root>/astribot_s1_deployment/scripts`).
-  - Remote or local policy inference server listening on `SERVER_URL` (default `http://127.0.0.1:8095`).
+- **Bundled in This Repo (`worker_rollout.py` + Mission Control)**:
+  - `deploy_client_example.py` (HTTP client & `34D` / S1 SDK frame conversion)
+  - `mission_control/{worker_rollout.py,s1_ik.py,projection.py,robot_bridge.py,app.py,...}`
+  - `astribot_s1_deployment/` (`scripts/s1_rollout_runtime.py`, `scripts/rollout_dataset.py`, `scripts/s1_tcp.py`, `envs/requirements-ros-py38.txt`, etc.) — now bundled directly in the repository.
+- **External Dependencies (Required on Target Robot Machine)**:
+  - **Astribot S1 SDK & URDF**: Official `core.astribot_api.astribot_client.Astribot` package + URDF `astribot_config/robot_config/astribot_s1/model/astribot_whole_body_with_head.urdf` (set `ASTRIBOT_SDK_ROOT` / `PI05_SDK_ROOT` if not in default path).
+  - **ROS1 Noetic**: `rospy`, `rosgraph`, `genpy`, `std_msgs`, `std_srvs` (`ROS_MASTER_URI`, `ROS_IP`, `unset ROS_HOSTNAME`).
+  - **Python Packages**: `numpy`, `scipy`, `opencv-python` (with FFmpeg/mp4v), `h5py`, `pyarrow` (used by `s1_rollout_runtime.py`), plus `flask` and `pillow` for the web console & showcase packager (`core-wam` Python `3.8.10` venv is the reference environment).
+  - **Policy Inference Server**: Remote or local HTTP server listening on `SERVER_URL` (default `http://127.0.0.1:8095`).
 
 ### Configurable Environment Variables (`start_mission_control.sh`)
 

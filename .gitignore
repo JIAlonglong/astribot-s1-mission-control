@@ -17,7 +17,6 @@ demos/
 teleop_dataset/
 stage0_out/
 paper_showcase_*/
-astribot_s1_deployment/
 
 # Large media & datasets
 *.mp4
@@ -27,6 +26,7 @@ astribot_s1_deployment/
 *.h5
 *.pt
 *.pth
+!astribot_s1_deployment/weights/*/*/metadata.pt
 *.safetensors
 
 # OS / Editor

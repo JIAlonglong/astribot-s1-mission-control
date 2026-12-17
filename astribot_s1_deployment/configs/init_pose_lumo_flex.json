@@ -1,0 +1,31 @@
+{
+  "source": "/home/baifuhuang/suheng/pi05_s1_server/init.sh",
+  "description": "Per-joint median frame-0 initial pose used across all 15 pi05_lumo_flex S1 real-robot trials (head pitch 0.8757 rad stays inside hardware limit and norm_stats [q01, q99]; torso and arms sit inside training distribution).",
+  "joint25": [
+    -0.0156,
+    -0.0077,
+    -0.2012,
+    0.5557,
+    -1.1738,
+    0.6765,
+    -0.0190,
+    0.2353,
+    0.1148,
+    -1.3826,
+    1.5001,
+    -0.1540,
+    0.3606,
+    0.1882,
+    0.0,
+    -0.1830,
+    0.1070,
+    1.2587,
+    1.5561,
+    0.1705,
+    0.1877,
+    -0.1868,
+    0.0,
+    0.0586,
+    0.8757
+  ]
+}

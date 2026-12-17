@@ -1,0 +1,24 @@
+name: jialong
+channels:
+  - defaults
+variables:
+  PYTHONNOUSERSITE: "1"
+dependencies:
+  - python=3.8
+  - numpy=1.24.3
+  - pip
+  - pip:
+      - pytest==8.3.5
+      - mujoco==3.2.3
+      - mujoco-python-viewer==0.1.4
+      - opencv-python==4.10.0.84
+      - scipy==1.10.1
+      - filterpy==1.4.5
+      - h5py==3.10.0
+      - pyyaml==6.0.3
+      - rospkg==1.6.3
+      - catkin_pkg==1.1.1
+      - "empy<4.0"
+      - cryptography==47.0.0
+      - colorama==0.4.6
+      - -e .
